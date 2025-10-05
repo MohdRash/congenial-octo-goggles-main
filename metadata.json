@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Zenith Sales Hub Full Version",
+  "description": "A modern, AI-powered sales management application for high-performance teams. It includes a comprehensive dashboard for sales representatives and an advanced super admin panel for team monitoring and management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
